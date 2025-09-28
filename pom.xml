@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.kalakriti</groupId>
+    <artifactId>kalakriti</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>kalakriti</name>
+    <description>Kala-Kriti Microservices Monorepo</description>
+
+    <modules>
+        <module>shared-library</module>
+        <module>config-server</module>
+        <module>eureka-server</module>
+        <module>gateway-service</module>
+        <module>user-service</module>
+        <module>artwork-service</module>
+        <module>order-service</module>
+        <module>notification-service</module>
+    </modules>
+</project>

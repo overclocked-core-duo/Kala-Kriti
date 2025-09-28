@@ -1,0 +1,5 @@
+kalakriti:
+  security:
+    jwt:
+      secret: ${JWT_SECRET:ChangeMeToAStrongSecretKeyForJWTGeneration123!}
+      expiration-seconds: ${JWT_EXPIRATION_SECONDS:3600}

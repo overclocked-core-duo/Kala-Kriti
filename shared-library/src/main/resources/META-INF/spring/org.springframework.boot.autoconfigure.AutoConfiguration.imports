@@ -1,0 +1,2 @@
+com.kalakriti.sharedlibrary.config.CorsAutoConfiguration
+com.kalakriti.sharedlibrary.security.JwtAutoConfiguration
